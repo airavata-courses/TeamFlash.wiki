@@ -1,6 +1,6 @@
-# Science Gateway Architecture for Weather Forecasting System
+# Weather Forecasting System - Science Gateway Architecture
 
-## Team Members:
+### Team Members:
 * Abhishek Mehra 
 * Debasis Dwivedy
 * Girish Gabra
