@@ -1,1 +1,1 @@
-# Component Registry
+# Registry
