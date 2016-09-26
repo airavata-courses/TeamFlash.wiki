@@ -1,6 +1,6 @@
 # Milestone 1
 
-Milestone 1 consists of building end-to-end system with following components:
+Milestone 1 consists of building an end-to-end system with following components:
 * [User Interface](https://github.com/airavata-courses/TeamFlash/wiki/Component---User-Interface)
 * [API Gateway](https://github.com/airavata-courses/TeamFlash/wiki/Component-API-Gateway)
 * [Registry](https://github.com/airavata-courses/TeamFlash/wiki/Component-Registry)
