@@ -7,3 +7,4 @@ The gateway sends an request to our registry module, which then determines what 
 Technology:
 * Java
 * MySQL DB
+* Camel-Jetty as an enterprise integration pattern
