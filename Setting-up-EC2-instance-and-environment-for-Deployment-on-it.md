@@ -6,47 +6,36 @@
 
 2) Connect to EC2 instance and follow the steps given below: 
 
-```For java services
-
+##For java services
+```
 sudo yum install java-1.8.0
 sudo yum install java-1.8.0-openjdk-devel
 sudo /usr/sbin/alternatives --config java
+```
 
+```
 yum install tomcat7
 cd /usr/share/tomcat7/bin
-
 vi start.sh
-##update the script inside this file: 
+###update the script inside this file: 
 sudo service tomcat7 start
 
 vi stop.sh
-##update the script inside this file: 
+###update the script inside this file: 
 sudo service tomcat7 stop
 ```
 
-
-```For mysql services 
-
+##For mysql services
+``` 
 yum install mysql mysql-server
-
 service mysqld start
-
-Then, try the one of the following following:
-
-(if you have not set password for mysql)
-
+###Then, try the one of the following following: (if you have not set password for mysql)
 mysql -u root
-
-
-# the mysql terminal opens. Execute the below commands
-
+### the mysql terminal opens. Execute the below commands
 create database sg
-
 create user test@localhost IDENTIFIED by '123456'
 GRANT ALL PRIVILEGES ON sg.* TO test@'localhost'
-
 use sg 
-
 CREATE TABLE `user_request_log_dtls` (
   `request_id` varchar(50) NOT NULL,
   `username` varchar(20) DEFAULT NULL,
@@ -55,12 +44,12 @@ CREATE TABLE `user_request_log_dtls` (
   `log_date` datetime DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
+## For mongo services
 
-``` For mongo services
+```
 cd /etc/yum.repos.d
 vi mongodb-org-3.2.repo
-
-add following to the mongodb-org-3.2.repo file:
+###add following to the mongodb-org-3.2.repo file:
 [mongodb-org-3.2]
 name=MongoDB Repository
 baseurl=https://repo.mongodb.org/yum/amazon/2013.03/mongodb-org/3.2/x86_64/
@@ -71,10 +60,10 @@ gpgkey=https://www.mongodb.org/static/pgp/server-3.2.asc
 sudo yum install -y mongodb-org
 vi /etc/mongod.conf
 
-add private IP in bindIP field. You van find private IP in the description of your instance
+###add private IP in bindIP field. You van find private IP in the description of your instance
 ```
 
-
-``` For node services
+##For node services
+``` 
 sudo yum install nodejs npm --enablerepo=epel
 ```
