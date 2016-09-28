@@ -11,7 +11,6 @@ Milestone 1 consists of building an end-to-end system with following components:
 * [Run Weather Forecast](https://github.com/airavata-courses/TeamFlash/wiki/Component-Weather-Forecast-Microservice)
 
 Major Activities:
-* [Continous Integration](https://github.com/airavata-courses/TeamFlash/wiki/Continuous-Integration)
 * [Code Deployment](https://github.com/airavata-courses/TeamFlash/wiki/Code-Deployment)
 
 ![alt text](https://github.com/airavata-courses/TeamFlash/blob/master/flash_logo.png "Logo Title Text 1")
