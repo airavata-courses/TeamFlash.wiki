@@ -8,3 +8,16 @@ Technology:
 * Java
 * MySQL DB
 * Camel-Jetty as an enterprise integration pattern
+
+Currently to view the logs, we haven't integrated it with the UI. To view the logs, we need to connect to our instance and run the following commands : 
+
+```
+sudo mysql -u test -p
+password : *******
+
+use sg
+
+select * from user_request_log_dtls;
+```
+
+Each request which triggers the chain will have a different request ID, and is inserted into the Database. 
