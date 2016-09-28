@@ -15,3 +15,10 @@ Major Activities:
 * [Code Deployment](https://github.com/airavata-courses/TeamFlash/wiki/Code-Deployment)
 
 ![alt text](https://github.com/airavata-courses/TeamFlash/blob/master/flash_logo.png "Logo Title Text 1")
+
+##The Architecture Followed : 
+
+1) Each Microservice interacts with the Gateway via REST. 
+
+2) Gateway Microservice is responsible for collecting all the information sent by each microservice and finally post the result to our UI module.
+
