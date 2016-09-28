@@ -14,4 +14,3 @@ Major Activities:
 * [Continous Integration](https://github.com/airavata-courses/TeamFlash/wiki/Continuous-Integration)
 * [Code Deployment](https://github.com/airavata-courses/TeamFlash/wiki/Code-Deployment)
 
-![](https://drive.google.com/file/d/0BxwCxNE7y3mHM1B1SU9wTFF4UjQ/view?usp=sharing)
