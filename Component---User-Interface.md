@@ -17,6 +17,6 @@ On user interface has these following fields:
 * Time(Number)
 * NEXRAD Station Name(Drop Down Menu)
 
-UI interacts with API Gateway to authorize user, send inputs to the subsequent micro-services and receive acknowledgement from them.
+UI interacts with API Gateway to authorize user, send inputs to the subsequent micro-services and receive acknowledgement from them.The final output is the weather prediction of the location if a positive response is obtained from forecast trigger micro-service or else "No" is printed to suggest that right now forecast trigger is not required i.e., it won't run
 
 Back to Milestone 1 Page : [Milestone 1](https://github.com/airavata-courses/TeamFlash/wiki/Milestone%201)
