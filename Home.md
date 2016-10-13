@@ -14,3 +14,7 @@ This objective of this project is to develop a personal weather predictor. This 
 * Milestone 2
 * Milestone 3
 * Milestone 4
+
+Link to run our service : 
+
+[SERVICE LINK](http://52.55.196.63:8888/login)
