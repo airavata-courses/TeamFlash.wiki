@@ -2,7 +2,7 @@
 
 # Dockerize
 
-* Our dockerizing architecture follows a basic principle that we encapsulate each of our microservice in a container and then deploy that container on the EC2 instance. 
+Our dockerizing architecture follows a basic principle that we encapsulate each of our microservice in a container and then deploy that container on the EC2 instance. 
 
 * The primary reason why we decided on this architecture is because it syncs with the microservice concept of independent deployment and continuous integration and deployment. Also, since our environment for each microservice is different (multiple languages), it was much cleaner to have a separate container for each microservice.
 
