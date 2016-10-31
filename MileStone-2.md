@@ -16,6 +16,25 @@ Our dockerizing architecture follows a basic principle that we encapsulate each 
 * For continuous deployment of these containers, we are building the containers inside the EC2 instance and deploying them there. We are making sure that we removing all the previous rogue containers present on the instance which is helping us host all the containers on a micro EC2 instance. 
 
 #Testing
+### Acceptance Testing:
+* We have created UAT scripts to test following scenarios:
+1. Login
+2. Logout
+3. Trigger Forecast Request
 
- 
+* Technologies used:
+1. Selenium WebDriver
+2. Java
+3. JUnit
 
+* The scripts are present at in Testing/UAT branch. For now, we have written scripts for Chrome browser. So, Chrome browser is a prerequisite to run these scripts.
+
+### Unit Testing:
+We have added unit tests in each micro service to test basic working functionality. 
+1. For Java services we have used JUnit framework
+2. For Python services we have used Unittest and Nose framework
+
+### Capacity Testing:
+* We have used SaopUI tool for testing capacities of our services. For this milestone we have plotted graphs for Java Sevices here as the logic we tried to exhaust the services is same in all services so the results will be almost same for all.
+
+Graphs:
