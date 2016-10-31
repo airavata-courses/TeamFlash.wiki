@@ -17,24 +17,26 @@ Our dockerizing architecture follows a basic principle that we encapsulate each 
 
 #Testing
 ### Acceptance Testing:
-* We have created UAT scripts to test following scenarios:
-1. Login
-2. Logout
-3. Trigger Forecast Request
+We have created UAT scripts to test following scenarios:
+* Login
+* Logout
+* Trigger Forecast Request
 
-* Technologies used:
-1. Selenium WebDriver
-2. Java
-3. JUnit
+Technologies used:
+* Selenium WebDriver
+* Java
+* JUnit
 
-* The scripts are present at in Testing/UAT branch. For now, we have written scripts for Chrome browser. So, Chrome browser is a prerequisite to run these scripts.
+The scripts are present at in Testing/UAT branch. For now, we have written scripts for Chrome browser. So, Chrome browser is a prerequisite to run these scripts.
 
 ### Unit Testing:
-We have added unit tests in each micro service to test basic working functionality. 
-1. For Java services we have used JUnit framework
-2. For Python services we have used Unittest and Nose framework
+We have added unit tests in each micro service to test basic working functionality.
+ 
+* For Java services we have used JUnit framework
+* For Python services we have used Unittest and Nose framework
 
 ### Capacity Testing:
-* We have used SaopUI tool for testing capacities of our services. For this milestone we have plotted graphs for Java Sevices here as the logic we tried to exhaust the services is same in all services so the results will be almost same for all.
+
+We have used SaopUI tool for testing capacities of our services. For this milestone we have plotted graphs for Java Sevices here as the logic we tried to exhaust the services is same in all services so the results will be almost same for all.
 
 Graphs:
