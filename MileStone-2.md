@@ -37,6 +37,14 @@ We have added unit tests in each micro service to test basic working functionali
 
 ### Capacity Testing:
 
-We have used SaopUI tool for testing capacities of our services. For this milestone we have plotted graphs for Java Sevices here as the logic we tried to exhaust the services is same in all services so the results will be almost same for all.
+We have used SoapUI tool for testing capacities of our services. For this milestone we have plotted graphs for Java Services here as the logic we tried to exhaust the services is same in all services so the results will be almost same for all.
 
 Graphs:
+
+**Forecast Trigger:**
+
+![Forecast Trigger](https://github.com/airavata-courses/TeamFlash/blob/master/Load%20Testing%20stats/LoadTestingForecastTrigger.jpeg)
+
+**Run Weather Forecast**
+
+![Run Weather Forecast](https://github.com/airavata-courses/TeamFlash/blob/master/Load%20Testing%20stats/LoadTestingRunForecast.jpeg)
