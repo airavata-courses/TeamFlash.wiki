@@ -45,6 +45,10 @@ Graphs:
 
 ![Forecast Trigger](https://github.com/airavata-courses/TeamFlash/blob/master/Load%20Testing%20stats/LoadTestingForecastTrigger.jpeg)
 
+[Statistics for Forecast Trigger](https://github.com/airavata-courses/TeamFlash/blob/master/Load%20Testing%20stats/EC2-Forecast%20Trigger%20statst.xml)
+
 **Run Weather Forecast**
 
 ![Run Weather Forecast](https://github.com/airavata-courses/TeamFlash/blob/master/Load%20Testing%20stats/LoadTestingRunForecast.jpeg)
+
+[Statistics for Run Forecast](https://github.com/airavata-courses/TeamFlash/blob/master/Load%20Testing%20stats/EC2-RunForecas%20statst.xml)
