@@ -1,15 +1,15 @@
 #Milestone 3
 
-#Zookeeper
+##Zookeeper
 
-#Architecture
+##Architecture
 
-#Load Balancing
+##Load Balancing
 
-#Fault Tolerance
+##Fault Tolerance
 
-#How to stop a service
+##How to stop a service
 
-#Code to break service
+##Code to break service
 
-#Service URL
+##Service URL
