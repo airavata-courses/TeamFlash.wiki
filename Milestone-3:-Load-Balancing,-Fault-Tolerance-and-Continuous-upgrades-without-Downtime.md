@@ -7,7 +7,20 @@ Below diagram depicts the architecture for our application:
 
 As shown in architecture, we have used zookeeper in load-balancing  and have replicated different instances for all micro-services. 
 
+##Technology Used
+Zookeeper Server
+Curator Framework(For Java Services)
+Kazoo Framework(For Python Services)
+
 ##Load Balancing
+We have 3 instances where following services are deployed: 
+* Data Ingestor
+* Storm Detection 
+* Storm Clustering 
+* Forecast Trigger 
+* Run Weather Forecast
+
+Whenever service is deployed it is deployed on all these three instances. Each instance of services registers itself to Zookeeper server along with its ip service and port dynamically. Gateway contacts Load Balancer Manager service to connect to desired service. Load Balancer Manager service uses ServiceProvider and Round-robin ProviderStrategy implementation which rotates instances available under given path so each gets some job to do.
 
 ##Fault Tolerance
 Each instance of microservice is registered with the zookeeper server. For any microservice, if any instance goes down, zookeeper server will delete the node for that instance. Hence when the request is sent to Load balancer, zookeeper server will return the node of server which is up and running. Thus flow of the application will not be interrupted and fault tolerance for the application is achieved.    
