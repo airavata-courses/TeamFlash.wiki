@@ -8,9 +8,9 @@ Below diagram depicts the architecture for our application:
 As shown in architecture, we have used zookeeper in load-balancing  and have replicated different instances for all micro-services. 
 
 ##Technology Used
-Zookeeper Server
-Curator Framework(For Java Services)
-Kazoo Framework(For Python Services)
+* Zookeeper Server
+* Curator Framework(For Java Services)
+* Kazoo Framework(For Python Services)
 
 ##Load Balancing
 We have 3 instances where following services are deployed: 
