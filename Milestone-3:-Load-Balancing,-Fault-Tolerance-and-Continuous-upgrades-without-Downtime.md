@@ -5,7 +5,9 @@
 ##Architecture
 Below diagram depicts the architecture for our application:
 
+![Architecture](https://github.com/airavata-courses/TeamFlash/blob/master/Architecture.png)
 
+As shown in architecture, we have used zookeeper in load-balancing  and have replicated different instances for all micro-services. 
 
 ##Load Balancing
 
