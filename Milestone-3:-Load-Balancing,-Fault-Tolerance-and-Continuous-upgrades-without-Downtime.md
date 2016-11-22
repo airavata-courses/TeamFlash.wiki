@@ -3,6 +3,9 @@
 ##Zookeeper
 
 ##Architecture
+Below diagram depicts the architecture for our application:
+
+
 
 ##Load Balancing
 
