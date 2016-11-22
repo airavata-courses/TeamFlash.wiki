@@ -1,7 +1,5 @@
 #Milestone 3
 
-##Zookeeper
-
 ##Architecture
 Below diagram depicts the architecture for our application:
 
@@ -19,7 +17,20 @@ Services are deployed on EC2 instance one at a time which enables the applicatio
 Also if the upgrades fail on the first instance, they do not proceed for the remaining instances
 
 ##How to stop a service
+####Instance 1: 52.9.64.108 
+This instance contains Gateway and registry along with all the other services. Please do not stop this instance. However if you want to stop individual services you can stop their docker containers.
+
+####Instance 2 and 3: 52.52.165.77 and 52.52.164.169
+All the services are deployed on these instances. Services: Data Ingestor,Storm Detection, Storm Clustering, Forecast Trigger and Run Weather Forecast. All the services can be stopped on this server by stopping their individual dockers. You can also close the instance itself.
+  
+####Instance 4: 52.52.144.190
+This instance contains Zookeeper server along with Load Balancer Manager service. Please do stop this instance or services on this instance.
 
 ##Code to break service
+We have used following code to break our services:
+
+
+Observations:
 
 ##Service URL
+Please login the application at 52.9.64.108:8888/login
