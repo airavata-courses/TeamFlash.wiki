@@ -52,3 +52,6 @@ Graphs:
 ![Run Weather Forecast](https://github.com/airavata-courses/TeamFlash/blob/master/Load%20Testing%20stats/LoadTestingRunForecast.jpeg)
 
 [Statistics for Run Forecast](https://github.com/airavata-courses/TeamFlash/blob/master/Load%20Testing%20stats/EC2-RunForecas%20statst.xml)
+
+##Service URL
+Please login the application at [http://ec2-52-55-196-63.compute-1.amazonaws.com:8888/](http://ec2-52-55-196-63.compute-1.amazonaws.com:8888/)
