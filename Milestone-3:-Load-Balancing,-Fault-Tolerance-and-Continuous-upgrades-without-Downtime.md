@@ -55,9 +55,7 @@ We have used following code to break our services:
                 result += Math.pow(i, 10000);
             }
             bigList.add(list);
-        }
-
-       
+        }       
 }
 
 We have added this code for testing purpose only and then commented it.
@@ -73,7 +71,6 @@ Load Testing with Burst Strategy which creates high traffic in Bursts, after eac
 * Test 4: Threads: 100, Limit on total number of seconds to run: 100
 
 Following tests are run on ForecastTrigger service.
-
 ![Capacity Testing Graph](https://github.com/airavata-courses/TeamFlash/blob/master/Capacity)
 
 ##Service URL
