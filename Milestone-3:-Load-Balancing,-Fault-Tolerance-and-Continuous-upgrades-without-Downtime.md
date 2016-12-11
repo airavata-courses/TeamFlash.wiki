@@ -1,11 +1,9 @@
-#Milestone 3
-
 ##Architecture
 Below diagram depicts the architecture for our application:
 
 ![Architecture](https://github.com/airavata-courses/TeamFlash/blob/master/Architecture.png)
 
-As shown in architecture, we have used zookeeper in load-balancing  and have replicated different instances for all micro-services. 
+As shown in architecture, we have used zookeeper to achieve load-balancing and fault tolerance. We have replicated different instances for all micro-services. 
 
 ##Technology Used
 * Zookeeper Server
@@ -13,14 +11,14 @@ As shown in architecture, we have used zookeeper in load-balancing  and have rep
 * Kazoo Framework(For Python Services)
 
 ##Load Balancing
-We have 3 instances where following services are deployed: 
+We have deployed 3 instances each of following microservices: 
 * Data Ingestor
 * Storm Detection 
 * Storm Clustering 
 * Forecast Trigger 
 * Run Weather Forecast
 
-Whenever service is deployed it is deployed on all these three instances. Each instance of services registers itself to Zookeeper server along with its ip service and port dynamically. Gateway contacts Load Balancer Manager service to connect to desired service. Load Balancer Manager service uses ServiceProvider and Round-robin ProviderStrategy implementation which rotates instances available under given path so each gets some job to do.
+Whenever service is deployed it is deployed on all these three instances. Each instance of services registers itself to Zookeeper server along with its ip and port dynamically. Gateway contacts "Load Balancer Manager" service to get response from desired service. Load Balancer Manager service uses ServiceProvider implementation of Curator Framework. Round-robin Provider Strategy is used in service discovery which rotates instances available under given path so each gets some job to do.
 
 ##Fault Tolerance
 Each instance of microservice is registered with the zookeeper server. For any microservice, if any instance goes down, zookeeper server will delete the node for that instance. Hence when the request is sent to Load balancer, zookeeper server will return the node of server which is up and running. Thus flow of the application will not be interrupted and fault tolerance for the application is achieved.    
@@ -29,15 +27,23 @@ Each instance of microservice is registered with the zookeeper server. For any m
 Services are deployed on EC2 instance one at a time which enables the application to run while new code for service is getting updated on one instance. Hence application upgrades happen without any downtime. 
 Also if the upgrades fail on the first instance, they do not proceed for the remaining instances
 
+###Explanation as per CAP Theorem
+##Consistency
+
+##Availability
+
+#Partition Tolerance
+
+
 ##How to stop a service
 ####Instance 1: 52.9.64.108 
-This instance contains Gateway and registry along with all the other services. Please do not stop this instance. However if you want to stop individual services you can stop their docker containers.
+This instance contains Gateway and registry along with all the other services. Please do not stop this instance. However if you want to stop individual services you can stop their docker containers. This instance also contains zookeeper server 2.
 
 ####Instance 2 and 3: 52.52.165.77 and 52.52.164.169
-All the services are deployed on these instances. Services: Data Ingestor,Storm Detection, Storm Clustering, Forecast Trigger and Run Weather Forecast. All the services can be stopped on this server by stopping their individual dockers. You can also close the instance itself.
+All the services are deployed on these instances. Services: Data Ingestor,Storm Detection, Storm Clustering, Forecast Trigger and Run Weather Forecast. All the services can be stopped on this server by stopping their individual dockers. You can also close the instance itself. 52.52.165.77 instance also contains zookeper server 3.
   
 ####Instance 4: 52.52.144.190
-This instance contains Zookeeper server along with Load Balancer Manager service. Please do stop this instance or services on this instance.
+This instance contains Zookeeper server 1 along with Load Balancer Manager service. Please do stop this instance or services on this instance.
 
 ##Code to break service
 We have used following code to break our services:
