@@ -73,12 +73,13 @@ Load Testing with Burst Strategy which creates high traffic in Bursts, after eac
 Following tests are run on ForecastTrigger service.
 ![Capacity Testing Graph](https://github.com/airavata-courses/TeamFlash/blob/master/Capacity)
 
-|Tests	  |Minimum |Maximum |Average |Last Request | Count TPS | Bytes | BPS |
-|-------  |--------|--------|--------|-------------|-----------|-------|-----|
-|Test 1	  |69	   |919	    |529.63  |342          |100	     |16.85	|92,000	|15509|
-|Test 2	  |175	   |175	    |175	   |175	         |1	     |5.34	|4532	|24235|
-|Test 3	  |69	   |1127    |138	   |138	         |333	     |7.04	|1728	|12169|
-|Test 4	  |81	   |9940    |126	   |126	272	 |7.87	     |1728	|13606|
+Observations for Load Balanced instance:
+|Tests	    |Minimum |Maximum |Average |Last Request | Count TPS | Bytes | BPS |
+|-----------|--------|--------|--------|-------------|-----------|-------|-----|
+|Test 1	    |69	   |919	    |529.63  |342          |100	     |16.85	|92,000	|15509|
+|Test 2	    |175	   |175	    |175	   |175	         |1	     |5.34	|4532	|24235|
+|Test 3	    |69	   |1127    |138	   |138	         |333	     |7.04	|1728	|12169|
+|Test 4	    |81	   |9940    |126	   |126	272	 |7.87	     |1728	|13606|
 
 ##Service URL
 Please login the application at [http://52.9.64.108:8888/login](http://52.9.64.108:8888/login)
