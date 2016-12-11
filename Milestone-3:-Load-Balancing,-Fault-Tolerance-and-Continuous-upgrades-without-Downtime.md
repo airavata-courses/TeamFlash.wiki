@@ -27,13 +27,19 @@ Each instance of microservice is registered with the zookeeper server. For any m
 Services are deployed on EC2 instance one at a time which enables the application to run while new code for service is getting updated on one instance. Hence application upgrades happen without any downtime. 
 Also if the upgrades fail on the first instance, they do not proceed for the remaining instances
 
-###Explanation as per CAP Theorem
-##Consistency
+##Explanation as per CAP Theorem
+###Consistency
+For each of the microservice mentioned earlier are containerized through docker. This docker is replicated across the 3 instances. Thus every instance of the service will provide same and consistent results with each other. 
 
-##Availability
+###Availability
+We have used zookeeper servers for load balancing the services. The zookeeper servers maintains high availability for all three services. We have 3 instances of zookeeper servers as well which creates a quoram and elects a leader which communicates with its clients. Thus high availability of Zookeeper servers are maintained. Each microservice registers itself on these zookeeper nodes as per following structure:
 
-#Partition Tolerance
+/[Name of service]/worker/[unique id of instance of service]
 
+Thus, each service node will have three unique ids registered. Zookeeper uses heartbeat mechanism to make sure that only available service is provided to the client. This is achieved by creating ephemeral nodes of each instance of service and using a ticktime of 2000s. Thus whenever any service goes down its node will be removed from the worker node of that service and thus zookeeper will not provide that instance to the client.
+
+###Partition Tolerance
+In our architecture, if gateway is goes down then the whole system will not work. In other cases, as explained above, if any of the service instance is down then other two instances will keep system running.
 
 ##How to stop a service
 ####Instance 1: 52.9.64.108 
