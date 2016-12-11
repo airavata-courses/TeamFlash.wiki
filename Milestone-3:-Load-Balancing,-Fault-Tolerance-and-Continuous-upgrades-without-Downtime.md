@@ -57,9 +57,11 @@ private void doCapactiyTesting()
         }
 }
 
-Observations:
-
-
+##Observations:
+Here we have ran multiple load tests with different parameters through SoapUI Tool.
+###Test Approach: 
+Load Testing with Burst Strategy which creates high traffic in Bursts, after each Burst the baseline LoadTest can assert that the system handles and recovers as required
+###Scenarios used for Load Testing:
 ![Capacity Test Results](https://github.com/airavata-courses/TeamFlash/blob/master/Capacity)
 
 ##Service URL
