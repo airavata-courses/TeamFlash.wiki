@@ -13,8 +13,4 @@ This objective of this project is to develop a personal weather predictor. This 
 * [Milestone 1](https://github.com/airavata-courses/TeamFlash/wiki/Milestone%201)
 * [Milestone 2](https://github.com/airavata-courses/TeamFlash/wiki/MileStone-2)
 * [Milestone 3](https://github.com/airavata-courses/TeamFlash/wiki/Milestone-3:-Load-Balancing,-Fault-Tolerance-and-Continuous-upgrades-without-Downtime)
-* Milestone 4
-
-Link to run our service : 
-
-[SERVICE LINK](http://52.55.196.63:8888/login)
+* [Milestone 4](https://github.com/airavata-courses/TeamFlash/wiki/Milestone-4:-Asynchronous-Services-and-Experiment-Catalogs)
