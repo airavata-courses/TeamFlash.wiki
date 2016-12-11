@@ -42,18 +42,25 @@ This instance contains Zookeeper server along with Load Balancer Manager service
 ##Code to break service
 We have used following code to break our services:
 
-private void doCapactiyTesting(){
-    List<ArrayList<Integer>> bigList = new ArrayList<ArrayList<Integer>>();
-    int result = 0;
-    for (int k = 0; k < 500; k++) {
-      ArrayList<Integer> list = new ArrayList<Integer>();
-      for (int i = 0; i < 500; i++) {
-        list.add(i);
-        result += Math.pow(i, 10000);
-      }
-      bigList.add(list);
-    }
+
+    private void doCapactiyTesting()
+    {
+        List<ArrayList<Integer>> bigList = new ArrayList<ArrayList<Integer>>();
+
+        int result = 0;
+        for (int k = 0; k < 500; k++) {
+            ArrayList<Integer> list = new ArrayList<Integer>();
+            for (int i = 0; i < 500; i++) {
+                list.add(i);
+                result += Math.pow(i, 10000);
+            }
+            bigList.add(list);
+        }
+
+       
 }
+
+We have added this code for testing purpose only and then commented it.
 
 ##Observations:
 Here we have ran multiple load tests with different parameters through SoapUI Tool.
@@ -64,6 +71,9 @@ Load Testing with Burst Strategy which creates high traffic in Bursts, after eac
 * Test 2: Threads: 100, Limit on total number of seconds to run: 10
 * Test 3: Threads: 10, Limit on total number of seconds to run: 100
 * Test 4: Threads: 100, Limit on total number of seconds to run: 100
+
+Following tests are run on ForecastTrigger service.
+
 ![Capacity Testing Graph](https://github.com/airavata-courses/TeamFlash/blob/master/Capacity)
 
 ##Service URL
