@@ -66,7 +66,7 @@ Load Testing with Burst Strategy which creates high traffic in Bursts, after eac
 * Test 2: Threads: 100, Limit on total number of seconds to run: 10
 * Test 3: Threads: 10, Limit on total number of seconds to run: 100
 * Test 4: Threads: 100, Limit on total number of seconds to run: 100
-![Capacity Test Results](https://github.com/airavata-courses/TeamFlash/blob/master/Capacity)
+![Capacity Testing Graph](https://github.com/airavata-courses/TeamFlash/blob/master/Capacity)
 
 ##Service URL
 Please login the application at [http://52.9.64.108:8888/login](http://52.9.64.108:8888/login)
