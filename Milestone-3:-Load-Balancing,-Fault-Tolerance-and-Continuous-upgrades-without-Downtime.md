@@ -42,8 +42,25 @@ This instance contains Zookeeper server along with Load Balancer Manager service
 ##Code to break service
 We have used following code to break our services:
 
+private void doCapactiyTesting()
+    {
+        List<ArrayList<Integer>> bigList = new ArrayList<ArrayList<Integer>>();
+
+        int result = 0;
+        for (int k = 0; k < 500; k++) {
+            ArrayList<Integer> list = new ArrayList<Integer>();
+            for (int i = 0; i < 500; i++) {
+                list.add(i);
+                result += Math.pow(i, 10000);
+            }
+            bigList.add(list);
+        }
+}
 
 Observations:
+
+
+![Capacity Test Results](https://github.com/airavata-courses/TeamFlash/blob/master/Capacity)
 
 ##Service URL
 Please login the application at [http://52.9.64.108:8888/login](http://52.9.64.108:8888/login)
