@@ -62,6 +62,10 @@ Here we have ran multiple load tests with different parameters through SoapUI To
 ###Test Approach: 
 Load Testing with Burst Strategy which creates high traffic in Bursts, after each Burst the baseline LoadTest can assert that the system handles and recovers as required
 ###Scenarios used for Load Testing:
+* Test 1: Threads: 10, Limit on total number of runs per thread: 10
+* Test 2: Threads: 100, Limit on total number of seconds to run: 10
+* Test 3: Threads: 10, Limit on total number of seconds to run: 100
+* Test 4: Threads: 100, Limit on total number of seconds to run: 100
 ![Capacity Test Results](https://github.com/airavata-courses/TeamFlash/blob/master/Capacity)
 
 ##Service URL
