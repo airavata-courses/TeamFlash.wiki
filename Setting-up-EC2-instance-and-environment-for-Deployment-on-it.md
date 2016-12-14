@@ -37,8 +37,8 @@ create user test@localhost IDENTIFIED by '123456'
 GRANT ALL PRIVILEGES ON sg.* TO test@'localhost'
 use sg 
 CREATE TABLE `user_request_log_dtls` (
-  `request_id` varchar(50) NOT NULL,
-  `username` varchar(20) DEFAULT NULL,
+  `request_id` varchar(500) NOT NULL,
+  `username` varchar(100) DEFAULT NULL,
   `microservice` varchar(20) DEFAULT NULL,
   `log_description` varchar(500) DEFAULT NULL,
   `log_date` datetime DEFAULT NULL
