@@ -6,3 +6,7 @@ The id generated in the above task will be used to keep track of status.Job alon
   
 ##Updates on UI
 User can submit a job using 'Weather Forecast' button. To view all jobs submitted by User, he can select 'View' button on UI. All jobs with task status are displayed. User can click on JobID to see the forecast GIF image if task is in FINISHED status. User can also resubmit the same job by selecting the particular job and clicking on 'Resubmit' button
+
+
+##Service URL
+Please login the application at [http://52.9.64.108:8888/login](http://52.9.64.108:8888/login)
